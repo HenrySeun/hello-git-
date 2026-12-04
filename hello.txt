@@ -11,3 +11,4 @@ fifth line added from remote
 
 Sixth line added from remote 
 
+Seventh line added using local machine 
